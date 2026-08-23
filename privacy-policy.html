@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>나의 살림 — 개인정보 처리방침</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            line-height: 1.7;
+            color: #1d1d1f;
+            background: #f5f5f7;
+            padding: 24px 16px 60px;
+        }
+        .container { max-width: 720px; margin: 0 auto; background: #fff; border-radius: 18px; padding: 40px 36px; box-shadow: 0 4px 24px rgba(0,0,0,0.08); }
+        h1 { font-size: 28px; font-weight: 700; margin-bottom: 6px; }
+        .subtitle { font-size: 14px; color: #6e6e73; margin-bottom: 32px; }
+        h2 { font-size: 18px; font-weight: 600; margin: 28px 0 10px; color: #1d1d1f; }
+        p { font-size: 15px; color: #3d3d3f; margin-bottom: 10px; }
+        ul { padding-left: 22px; margin-bottom: 10px; }
+        li { font-size: 15px; color: #3d3d3f; margin-bottom: 4px; }
+        .badge { display: inline-block; background: #e8f4fd; color: #0071e3; font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 20px; margin-bottom: 16px; }
+        .divider { border: none; border-top: 1px solid #e5e5ea; margin: 20px 0; }
+        footer { text-align: center; margin-top: 32px; font-size: 13px; color: #aaa; }
+        .lang-switch { text-align: right; margin-bottom: 24px; }
+        .lang-switch button { background: none; border: 1px solid #ddd; border-radius: 8px; padding: 4px 12px; font-size: 13px; cursor: pointer; margin-left: 6px; }
+        .lang-switch button.active { background: #0071e3; color: #fff; border-color: #0071e3; }
+        #ko, #en { display: block; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="lang-switch">
+        <button class="active" onclick="show('ko')">한국어</button>
+        <button onclick="show('en')">English</button>
+    </div>
+
+    <!-- 한국어 -->
+    <div id="ko">
+        <div class="badge">개인정보 처리방침</div>
+        <h1>나의 살림</h1>
+        <p class="subtitle">최종 업데이트: 2026년 8월 21일</p>
+
+        <p>나의 살림(이하 "앱")은 사용자의 개인정보를 중요하게 생각합니다. 본 방침은 앱이 어떤 데이터를 다루는지 투명하게 안내합니다.</p>
+
+        <h2>1. 수집하는 정보</h2>
+        <p>앱은 외부 서버로 사용자의 개인정보를 전송하거나 저장하지 않습니다. 모든 데이터(거래 내역, 카테고리, 예산, 영수증 사진)는 <strong>사용자 기기 내부에만 저장</strong>됩니다.</p>
+
+        <h2>2. 환율 정보 조회</h2>
+        <p>앱은 한국수출입은행 공공 API를 통해 환율 정보를 가져옵니다. 이 과정에서 사용자의 개인정보는 전송되지 않으며, 환율 데이터만 수신됩니다.</p>
+
+        <h2>3. 카메라 및 사진 접근</h2>
+        <p>영수증을 스캔할 때 카메라 접근 권한을 요청합니다. 촬영된 이미지는 기기 내부에만 저장되며 외부로 전송되지 않습니다.</p>
+
+        <h2>4. Face ID / 비밀번호</h2>
+        <p>앱 잠금 기능은 Apple의 LocalAuthentication 프레임워크를 사용합니다. 생체 인증 정보는 앱이 접근하지 않으며 iOS 시스템이 직접 처리합니다.</p>
+
+        <h2>5. 데이터 내보내기</h2>
+        <p>CSV 내보내기 기능은 사용자가 직접 공유 대상을 선택합니다. 앱은 내보낸 데이터를 별도로 저장하거나 전송하지 않습니다.</p>
+
+        <h2>6. 광고</h2>
+        <p>앱은 Google AdMob을 통해 광고를 표시합니다. AdMob은 광고 제공 및 성능 측정을 위해 기기 식별자, IP 주소, 광고 ID 등 일부 기기 정보를 처리할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 참고하세요.</p>
+
+        <h2>7. 아동 개인정보</h2>
+        <p>앱은 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
+
+        <h2>8. 문의</h2>
+        <p>개인정보 처리방침에 관한 문의사항은 아래 이메일로 연락해 주세요.</p>
+        <p><strong>hcmeandev@gmail.com</strong></p>
+
+        <hr class="divider">
+        <footer>© 2026 나의 살림. All rights reserved.</footer>
+    </div>
+
+    <!-- English -->
+    <div id="en" style="display:none">
+        <div class="badge">Privacy Policy</div>
+        <h1>MySalim</h1>
+        <p class="subtitle">Last updated: August 21, 2026</p>
+
+        <p>MySalim ("the App") respects your privacy. This policy explains transparently how the App handles data.</p>
+
+        <h2>1. Information We Collect</h2>
+        <p>The App does not transmit or store any personal information on external servers. All data (transactions, categories, budgets, receipt photos) is stored <strong>only on your device</strong>.</p>
+
+        <h2>2. Exchange Rate Lookups</h2>
+        <p>The App fetches exchange rates from the Korea Eximbank public API. No personal information is sent during this process — only exchange rate data is received.</p>
+
+        <h2>3. Camera and Photos</h2>
+        <p>Camera access is requested when scanning receipts. Images are stored only on your device and are never transmitted externally.</p>
+
+        <h2>4. Face ID / Passcode</h2>
+        <p>The app lock feature uses Apple's LocalAuthentication framework. The App never accesses biometric data — authentication is handled entirely by iOS.</p>
+
+        <h2>5. Data Export</h2>
+        <p>The CSV export feature lets you choose where to share your data. The App does not independently store or transmit exported data.</p>
+
+        <h2>6. Advertising</h2>
+        <p>The App displays ads via Google AdMob. AdMob may process certain device information — including device identifiers, IP address, and advertising ID — to serve and measure ads. For details, see <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
+
+        <h2>7. Children's Privacy</h2>
+        <p>The App is not directed at children under 13 and does not knowingly collect personal information from children.</p>
+
+        <h2>8. Contact</h2>
+        <p>For questions about this privacy policy, please contact us at:</p>
+        <p><strong>hcmeandev@gmail.com</strong></p>
+
+        <hr class="divider">
+        <footer>© 2026 MySalim. All rights reserved.</footer>
+    </div>
+</div>
+
+<script>
+function show(lang) {
+    document.getElementById('ko').style.display = lang === 'ko' ? 'block' : 'none';
+    document.getElementById('en').style.display = lang === 'en' ? 'block' : 'none';
+    document.querySelectorAll('.lang-switch button').forEach((b, i) => {
+        b.className = (i === 0 && lang === 'ko') || (i === 1 && lang === 'en') ? 'active' : '';
+    });
+}
+</script>
+</body>
+</html>
